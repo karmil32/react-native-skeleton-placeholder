@@ -1,0 +1,1 @@
+{"version":3,"file":"svg-rendered.d.ts","sourceRoot":"","sources":["../src/svg-rendered.tsx"],"names":[],"mappings":"AAAA,OAAO,KAAK,MAAM,OAAO,CAAC;AAG1B,OAAO,EAAC,QAAQ,EAAC,MAAM,SAAS,CAAC;AAEjC,KAAK,gBAAgB,GAAG;IACtB,KAAK,EAAE,QAAQ,EAAE,CAAC;IAClB,mBAAmB,EAAE,MAAM,CAAC;CAC7B,CAAC;AACF,QAAA,MAAM,WAAW,mCAAsC,gBAAgB,sBAqBtE,CAAC;AAEF,eAAe,WAAW,CAAC"}
